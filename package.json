@@ -1,0 +1,18 @@
+{
+  "name": "dough-and-co-static",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build-check.mjs",
+    "lint": "node scripts/lint-check.mjs",
+    "test": "node --test tests/site-logic.test.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
